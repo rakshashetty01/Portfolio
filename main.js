@@ -1727,7 +1727,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (cmd === 'education') {
           responseLine.innerHTML = `Education: BCA (CGPA: 8.65) @ KLE Society's S Nijalingappa College, Bangalore City University (2022–2025) | Pre-University @ R N Shetty PU College (2020–2022)`;
         } else if (cmd === 'experience') {
-          responseLine.innerHTML = `Experience: Medical Counselor (2026–Present) @ IVF Access Rajajinagar | Accountant &amp; Admin Executive (2025–2026) @ IVF Access | Business Analytics Intern (2025) @ Certisured | Research Head &amp; Student Council (2023–2025)`;
+          responseLine.innerHTML = `Experience: Medical Counsellor (2026–Present) @ IVF Access Rajajinagar | Accountant &amp; Admin Executive (2025–2026) @ IVF Access | Business Analytics Intern (2025) @ Certisured | Research Head &amp; Student Council (2023–2025)`;
         } else if (cmd === 'activities' || cmd === 'internships' || cmd === 'research') {
           responseLine.innerHTML = `
             <span style="color:#FDE047; font-weight:700;">Internships, Leadership &amp; Activities:</span><br>
@@ -1741,7 +1741,7 @@ document.addEventListener('DOMContentLoaded', () => {
           responseLine.innerHTML = `Direct contact: <span style="color:#FDE047;">rakshashetty983@gmail.com</span> | Rajajinagar, Bangalore-10<br>LinkedIn: <a href="https://www.linkedin.com/in/raksha-shetty-591157250/" target="_blank" rel="noopener noreferrer" style="color:#60A5FA; text-decoration:underline;">linkedin.com/in/raksha-shetty-591157250</a>`;
           showToast('🎉 Let’s connect and collaborate!');
         } else if (cmd === 'whoami') {
-          responseLine.innerHTML = `Raksha — Medical Counselor &amp; Healthcare Administrator | BCA Graduate (CGPA: 8.65)`;
+          responseLine.innerHTML = `Raksha — Medical Counsellor &amp; Healthcare Administrator | BCA Graduate (CGPA: 8.65)`;
         } else if (cmd === 'languages') {
           responseLine.innerHTML = `Languages: English (Fluent), Kannada (Native / Fluent)`;
         } else if (cmd === 'drone') {
