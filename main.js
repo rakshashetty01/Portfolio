@@ -1017,12 +1017,12 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'Empathetic Healthcare Counseling & Confidential Records Operations',
       img: 'assets/clinical_healthcare.jpg',
       specs: [
-        { label: 'Clinic', val: 'IVF Access, Rajajinagar, Bengaluru' },
+        { label: 'Clinic', val: 'IVF Access, Bengaluru' },
         { label: 'Tenure', val: '2026 — Present' },
         { label: 'Focus', val: 'Patient Needs Counseling & Coordination' },
         { label: 'Integrity', val: '100% Strict Medical Record Confidentiality' }
       ],
-      desc: 'Direct client counseling and healthcare operational coordination at IVF Access, Rajajinagar. Guiding prospective and ongoing clients through specialized clinical care pathways, explaining clinical protocols with deep empathy, and managing comprehensive medical intake registrations.',
+      desc: 'Direct client counseling and healthcare operational coordination at IVF Access, Bengaluru. Guiding prospective and ongoing clients through specialized clinical care pathways, explaining clinical protocols with deep empathy, and managing comprehensive medical intake registrations.',
       features: [
         'Counsel clients and evaluate unique care requirements with compassion, active listening, and clarity.',
         'Coordinate patient registrations, ongoing follow-ups, and proactive communication cycles.',
@@ -1053,12 +1053,12 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'Healthcare Financial Ledgers, Invoicing & Operational Workflows',
       img: 'assets/proj_pulsepay.jpg',
       specs: [
-        { label: 'Organization', val: 'IVF Access, Rajajinagar, Bengaluru' },
+        { label: 'Organization', val: 'IVF Access, Bengaluru' },
         { label: 'Period', val: '2025 — 2026' },
         { label: 'System', val: 'Tally ERP & Microsoft Excel' },
         { label: 'Role', val: 'Accountant & Administration Executive' }
       ],
-      desc: 'Managed end-to-end accounting operations, billing verification, and routine administration at IVF Access Rajajinagar. Maintained pristine financial ledgers, processed patient service invoices, and streamlined routine clinic office operations.',
+      desc: 'Managed end-to-end accounting operations, billing verification, and routine administration at IVF Access, Bengaluru. Maintained pristine financial ledgers, processed patient service invoices, and streamlined routine clinic office operations.',
       features: [
         'Managed daily billing, invoice generation, receipts, and multi-mode payment reconciliations.',
         'Maintained structured spreadsheets and business records in Excel and Tally ERP.',
@@ -1727,7 +1727,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (cmd === 'education') {
           responseLine.innerHTML = `Education: BCA (CGPA: 8.65) @ KLE Society's S Nijalingappa College, Bangalore City University (2022–2025) | Pre-University @ R N Shetty PU College (2020–2022)`;
         } else if (cmd === 'experience') {
-          responseLine.innerHTML = `Experience: Medical Counsellor (2026–Present) @ IVF Access Rajajinagar | Accountant &amp; Admin Executive (2025–2026) @ IVF Access | Business Analytics Intern (2025) @ Certisured | Research Head &amp; Student Council (2023–2025)`;
+          responseLine.innerHTML = `Experience: Medical Counsellor (2026–Present) @ IVF Access Bengaluru | Accountant &amp; Admin Executive (2025–2026) @ IVF Access | Business Analytics Intern (2025) @ Certisured | Research Head &amp; Student Council (2023–2025)`;
         } else if (cmd === 'activities' || cmd === 'internships' || cmd === 'research') {
           responseLine.innerHTML = `
             <span style="color:#FDE047; font-weight:700;">Internships, Leadership &amp; Activities:</span><br>
@@ -1738,7 +1738,7 @@ document.addEventListener('DOMContentLoaded', () => {
             • 🚁 <strong>VLOS Drone Operations</strong> | Hands-on Pilot Training &amp; Flight Safety
           `;
         } else if (cmd === 'hire' || cmd === 'contact') {
-          responseLine.innerHTML = `Direct contact: <span style="color:#FDE047;">rakshashetty983@gmail.com</span> | Rajajinagar, Bangalore-10<br>LinkedIn: <a href="https://www.linkedin.com/in/raksha-shetty-591157250/" target="_blank" rel="noopener noreferrer" style="color:#60A5FA; text-decoration:underline;">linkedin.com/in/raksha-shetty-591157250</a>`;
+          responseLine.innerHTML = `Direct contact: <span style="color:#FDE047;">rakshashetty983@gmail.com</span> | Bengaluru<br>LinkedIn: <a href="https://www.linkedin.com/in/raksha-shetty-591157250/" target="_blank" rel="noopener noreferrer" style="color:#60A5FA; text-decoration:underline;">linkedin.com/in/raksha-shetty-591157250</a>`;
           showToast('🎉 Let’s connect and collaborate!');
         } else if (cmd === 'whoami') {
           responseLine.innerHTML = `Raksha — Medical Counsellor &amp; Healthcare Administrator | BCA Graduate (CGPA: 8.65)`;

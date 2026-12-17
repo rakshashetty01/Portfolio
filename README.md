@@ -10,13 +10,13 @@ A high-performance personal portfolio featuring editorial typography, Royal Maro
 
 BCA graduate with specialized experience in healthcare client counseling, accounting, and office administration. Skilled in client communication, records management, billing, Excel reporting, and operational coordination. Knowledge of Power BI, Java, HTML, Figma, and business productivity tools. Known for careful documentation, confidentiality, and clear communication.
 
-- **Current Role**: Medical Counselor @ IVF Access, Rajajinagar, Bengaluru (2026 – Present)
-- **Previous Role**: Accountant and Administration Executive @ IVF Access, Rajajinagar, Bengaluru (2025 – 2026)
+- **Current Role**: Medical Counselor @ IVF Access, Bengaluru (2026 – Present)
+- **Previous Role**: Accountant and Administration Executive @ IVF Access, Bengaluru (2025 – 2026)
 - **Education**: Bachelor of Computer Applications (BCA) | **CGPA: 8.65**, KLE Society's S Nijalingappa College, Bangalore City University (2022 – 2025)
 - **Internships**: Business Analytics @ Certisured (2025), Java Core & Web Development @ Anudip Foundation
 - **Certifications & Training**: VLOS Drone Operations Hands-on Training, Research Head & Student Council Member
 - **Email**: [rakshashetty@gmail.com](mailto:rakshashetty@gmail.com)
-- **Location**: Rajajinagar, Bangalore-10
+- **Location**: Bengaluru
 
 ---
 
@@ -50,8 +50,8 @@ BCA graduate with specialized experience in healthcare client counseling, accoun
 ## 🚀 Local Development
 
 ```bash
-git clone https://github.com/rakshashetty01/Porfolio.git
-cd Porfolio
+git clone https://github.com/rakshashetty01/Portfolio.git
+cd Portfolio
 python3 -m http.server 3000
 ```
 
